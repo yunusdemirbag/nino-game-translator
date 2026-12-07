@@ -64,7 +64,9 @@ private object SignFonts {
     @Volatile private var latin: FontFamily? = null
     @Volatile private var kufi: FontFamily? = null
 
+    // Font(path, assets) geç yüklenir; dosya yoksa çizimde çöker (4.7.0). Önce dosyanın açıldığına bakılır.
     fun latin(assets: AssetManager): FontFamily = latin ?: runCatching {
+        assets.open("fonts/BarlowCondensed-Bold.ttf").use { check(it.read() >= 0) }
         FontFamily(Font("fonts/BarlowCondensed-Bold.ttf", assets, FontWeight.Bold))
     }.getOrDefault(FontFamily.SansSerif).also { latin = it }
 

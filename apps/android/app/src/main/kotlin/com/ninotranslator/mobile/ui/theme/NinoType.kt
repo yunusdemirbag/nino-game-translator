@@ -59,18 +59,24 @@ object SubtitleFonts {
 
     @OptIn(androidx.compose.ui.text.ExperimentalTextApi::class)
     private fun build(assets: AssetManager): Map<SubtitleFont, FontFamily> {
-        fun fam(vararg fonts: () -> Font): FontFamily =
-            runCatching { FontFamily(fonts.map { it() }) }.getOrDefault(FontFamily.Default)
+        // Font(path, assets) dosyayı geç yükler: dosya pakette yoksa hata çizim anında gelir ve uygulama çöker
+        // (4.7.0). Bu yüzden dosyalar önce açılıp denetlenir; biri yoksa sistem yazı tipi kullanılır.
+        fun present(vararg paths: String) = paths.all { path ->
+            runCatching { assets.open(path).use { it.read() >= 0 } }.getOrDefault(false)
+        }
+        fun fam(paths: Array<String>, vararg fonts: () -> Font): FontFamily =
+            if (!present(*paths)) FontFamily.Default
+            else runCatching { FontFamily(fonts.map { it() }) }.getOrDefault(FontFamily.Default)
         return mapOf(
-            SubtitleFont.CONDENSED to fam(
+            SubtitleFont.CONDENSED to fam(arrayOf("fonts/BarlowCondensed-SemiBold.ttf", "fonts/BarlowCondensed-Bold.ttf"),
                 { Font("fonts/BarlowCondensed-SemiBold.ttf", assets, FontWeight.SemiBold) },
                 { Font("fonts/BarlowCondensed-Bold.ttf", assets, FontWeight.Bold) },
             ),
-            SubtitleFont.MODERN to fam(
+            SubtitleFont.MODERN to fam(arrayOf("fonts/Barlow-SemiBold.ttf", "fonts/Barlow-Bold.ttf"),
                 { Font("fonts/Barlow-SemiBold.ttf", assets, FontWeight.SemiBold) },
                 { Font("fonts/Barlow-Bold.ttf", assets, FontWeight.Bold) },
             ),
-            SubtitleFont.ROUNDED to fam(
+            SubtitleFont.ROUNDED to fam(arrayOf("fonts/Nunito-Variable.ttf"),
                 {
                     Font("fonts/Nunito-Variable.ttf", assets, FontWeight(650),
                         variationSettings = FontVariation.Settings(FontVariation.weight(650)))

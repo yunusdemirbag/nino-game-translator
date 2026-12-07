@@ -32,8 +32,8 @@ android {
         targetSdk 36
         // Öntanımlı değerler yayındaki Android sürümünden (kod 60) büyük (kullanıcı kararı: 4.5.1); böylece düz bir derleme
         // de eskisinin üstüne kurulur. Yayında -Pnino.versionCode / -Pnino.versionName ile verilir.
-        versionCode((findProperty('nino.versionCode') ?: '70').toString().toInteger())
-        versionName((findProperty('nino.versionName') ?: '4.7.0').toString())
+        versionCode((findProperty('nino.versionCode') ?: '71').toString().toInteger())
+        versionName((findProperty('nino.versionName') ?: '4.7.1').toString())
         ndk { abiFilters(*abis) }
         testInstrumentationRunner 'androidx.test.runner.AndroidJUnitRunner'
         if (!skipNative) {
@@ -88,9 +88,14 @@ android {
 
 // Üretilen varlıklar: altyazı yazı tipleri (OFL) ve NOTICE. Oyun paketleri gömülmez (havuzdan iner); sözlük ve model
 // listesi Nino'nun kendi dosyaları olarak src/main/assets içinde. Sync: klasörde eski dosya kalmaz.
+def subtitleFontDir = [new File(repoRoot, 'apps/tv-web/src/fonts'), new File(repoRoot, 'tv-webos/fonts')]
+    .find { new File(it, 'Barlow-Bold.ttf').isFile() }
+if (subtitleFontDir == null) throw new GradleException("Altyazı yazı tipleri bulunamadı (apps/tv-web/src/fonts)")
 tasks.register('copyNinoAssets', Sync) {
     into layout.buildDirectory.dir('generated/nino-assets')
-    from("$repoRoot/tv-webos/fonts") { include '*.ttf', 'OFL-*.txt'; into 'fonts' }
+    // Yazı tipleri apps/tv-web/src/fonts'ta (eski düzende tv-webos/fonts). 4.7.0 eski yolu aradığı için yazı tipsiz
+    // çıktı ve altyazı ekranı çöktü; artık klasör bulunamazsa derleme durur.
+    from(subtitleFontDir) { include '*.ttf', 'OFL-*.txt'; into 'fonts' }
     // Lisans atfı: Ayarlar'daki telif satırı NOTICE'tan okunur (metin tek yerde durur).
     from(repoRoot) { include 'NOTICE' }
 }
@@ -129,7 +134,10 @@ def pickNewest = { List<File> dirs, java.util.regex.Pattern pattern ->
 }
 tasks.register('copyTvPackages') {
     def out = layout.buildDirectory.dir('generated/nino-tv-packages/tv')
-    def caDir = new File(repoRoot, 'windows/src/Nino.TvInstall/Samsung/ca')
+    // Yeni düzende apps/windows altında; eski düzen yedek. 4.7.0 eski yolu aradı ve sertifikalar pakete girmedi.
+    def caDir = [new File(repoRoot, 'apps/windows/src/Nino.TvInstall/Samsung/ca'),
+                 new File(repoRoot, 'windows/src/Nino.TvInstall/Samsung/ca')].find { it.isDirectory() }
+        ?: new File(repoRoot, 'apps/windows/src/Nino.TvInstall/Samsung/ca')
     outputs.dir(out)
     outputs.upToDateWhen { false }
     doLast {
