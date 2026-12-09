@@ -94,7 +94,7 @@
 | Mac | [Nino-Mac.zip](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Mac.zip) | [التثبيت ↓](#setup-mac) |
 | Windows | [Nino-Windows-Setup.exe](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Windows-Setup.exe) | [التثبيت ↓](#setup-windows) |
 | iPhone و iPad | [TestFlight (نسخة تجريبية من Apple)](https://testflight.apple.com/join/1K3Q1KXp) | [التثبيت ↓](#setup-iphone) |
-| هاتف Android | [Nino-Telefon.apk (ملف تثبيت)](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Telefon.apk) | [التثبيت ↓](#setup-android) |
+| هاتف Android | [Google Play](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile) · [Nino-Telefon.apk (ملف تثبيت)](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Telefon.apk) | [التثبيت ↓](#setup-android) |
 | التلفاز (Android TV و LG و Samsung) | يثبّته Nino Game Translator بنفسه | [التثبيت ↓](#setup-tv) |
 | Linux (للمستخدمين المتقدمين) | عبر Docker | [التثبيت ↓](#setup-linux) |
 
@@ -122,6 +122,10 @@
 
 <a id="setup-android"></a>
 ### هاتف Android
+**الأسهل:** ثبّت Nino من [Google Play](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile)؛ وتصل التحديثات تلقائيًا.
+
+إذا لم تتمكن من استخدام Google Play، استخدم ملف APK:
+
 1. نزّل **Nino-Telefon.apk** على هاتفك وافتحه.
 2. إذا ظهرت رسالة "تثبيت التطبيقات غير المعروفة"، فعّل **السماح من هذا المصدر** ثم ارجع.
 3. اضغط **تثبيت** ثم افتح Nino Game Translator.

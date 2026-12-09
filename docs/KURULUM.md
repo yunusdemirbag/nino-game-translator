@@ -95,8 +95,8 @@ iPhone uygulaması App Store incelemesinde. O zamana kadar **TestFlight** ile ü
 
 Kurulum adımları Android ile aynıdır (Bölüm 3.2).
 
-> **Google Play:** Android uygulaması Google Play'de kapalı testte. Herkese açılınca bağlantısı burada olacak; o zamana
-> kadar APK ile kurun (Bölüm 3).
+> **Google Play:** Android uygulaması Google Play'de: [Nino Game Translator](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile). Google Play'i kullanamıyorsanız
+> APK ile kurunuz (Bölüm 3).
 
 ---
 

@@ -90,7 +90,7 @@ Then start your game and, in Nino Game Translator, drag the plug into the socket
 | Mac | [Nino-Mac.zip](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Mac.zip) | [Setup ↓](#setup-mac) |
 | Windows | [Nino-Windows-Setup.exe](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Windows-Setup.exe) | [Setup ↓](#setup-windows) |
 | iPhone and iPad | [TestFlight (Apple's free beta app)](https://testflight.apple.com/join/1K3Q1KXp) | [Setup ↓](#setup-iphone) |
-| Android phone | [Nino-Telefon.apk (install file, not on Google Play yet)](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Telefon.apk) | [Setup ↓](#setup-android) |
+| Android phone | [Google Play](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile) · [Nino-Telefon.apk (install file)](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Telefon.apk) | [Setup ↓](#setup-android) |
 | TV (Android TV, LG, Samsung) | Nino Game Translator installs it | [Setup ↓](#setup-tv) |
 | Linux (advanced) | With Docker | [Setup ↓](#setup-linux) |
 
@@ -118,6 +118,10 @@ All files: [Nino Game Translator release page](https://github.com/yunusdemirbag/
 
 <a id="setup-android"></a>
 ### Android phone
+**Easiest:** install Nino from [Google Play](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile); updates arrive automatically.
+
+If you can't use Google Play, use the APK:
+
 1. Download **Nino-Telefon.apk** on your phone and open it.
 2. If your phone blocks apps from unknown sources, turn on **Allow from this source** in Settings, then come back.
 3. Tap **Install**, then open Nino Game Translator.

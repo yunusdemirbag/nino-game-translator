@@ -90,7 +90,7 @@ Sonra oyunu aç ve Nino Game Translator'da fişi prize sürükle: çeviri başla
 | Mac | [Nino-Mac.zip](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Mac.zip) | [Kurulum ↓](#kurulum-mac) |
 | Windows | [Nino-Windows-Setup.exe](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Windows-Setup.exe) | [Kurulum ↓](#kurulum-windows) |
 | iPhone ve iPad | [TestFlight (Apple'ın deneme uygulaması)](https://testflight.apple.com/join/1K3Q1KXp) | [Kurulum ↓](#kurulum-iphone) |
-| Android telefon | [Nino-Telefon.apk (kurulum dosyası)](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Telefon.apk) | [Kurulum ↓](#kurulum-android) |
+| Android telefon | [Google Play](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile) · [Nino-Telefon.apk (kurulum dosyası)](https://github.com/yunusdemirbag/nino-game-translator/releases/latest/download/Nino-Telefon.apk) | [Kurulum ↓](#kurulum-android) |
 | TV (Android TV, LG, Samsung) | Nino Game Translator kendisi kurar | [Kurulum ↓](#kurulum-tv) |
 | Linux (ileri düzey) | Docker ile | [Kurulum ↓](#kurulum-linux) |
 
@@ -118,6 +118,10 @@ Bütün dosyalar: [Nino Game Translator sürüm sayfası](https://github.com/yun
 
 <a id="kurulum-android"></a>
 ### Android telefon
+**En kolayı:** Nino'yu [Google Play'den](https://play.google.com/store/apps/details?id=com.ninotranslator.mobile) yükle; güncellemeler kendiliğinden gelir.
+
+Google Play kullanamıyorsan APK ile:
+
 1. Telefonda yukarıdaki tablodan **Nino-Telefon.apk** dosyasını (Android kurulum dosyası) indir ve aç.
 2. Telefon "bilinmeyen uygulamalar" diye uyarırsa Ayarlar'da **Bu kaynaktan izin ver**'i aç ve geri dön.
 3. **Yükle**'ye dokun, Nino Game Translator'ı aç.
