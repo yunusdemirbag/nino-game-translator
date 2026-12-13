@@ -53,7 +53,8 @@ cd site && npx wrangler deploy
 `_headers` güvenlik başlıklarını verir, `.assetsignore` `.htaccess`'i yayından çıkarır.
 
 Eski adres `https://yunusdemirbag.github.io/nino-game-translator/` (açık depodaki `gh-pages` dalı) olduğu gibi kalır;
-TV'lerin indirdiği `tv.apk` ve `is.gd/ninotvapk` kısa bağlantısı oraya gider. GitHub Pages'e özel alan adı **bağlanmaz**:
+eski `is.gd/ninotvapk` kısa bağlantısı oraya gider (is.gd Türkiye'de bazı hatlarda engelli). Kullanıcılara verilen adres
+`https://ninogametranslator.com/tv.apk`'dir; `site/public/tv.apk` her yeni TV sürümünde `gh-pages`'teki ile birlikte yenilenir. GitHub Pages'e özel alan adı **bağlanmaz**:
 bağlanırsa github.io adresleri yönlendirmeye döner ve TV'deki Downloader yönlendirmeli dosyayı indiremez.
 
 ## Kurulum videosu

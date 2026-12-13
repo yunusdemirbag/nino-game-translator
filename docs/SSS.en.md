@@ -126,7 +126,7 @@ If you cannot find the build row, or tapping it 7 times does nothing:
 
 3. If the row does not exist at all, the TV is most likely not an Android TV. Apps cannot be installed on Vidaa, TiVo OS, Titan OS or non-Android Vestel TVs.
 
-4. If it is an Android TV but you cannot reach developer options, the last resort is a manual install: in the TV's browser type is.gd/ninotvapk in the address bar, then open and install the downloaded file. Then turn on Nino under Settings › Apps › Special app access › Display over other apps. An app installed this way does not update by itself.
+4. If it is an Android TV but you cannot reach developer options, the last resort is a manual install: in the TV's browser type ninogametranslator.com/tv.apk in the address bar, then open and install the downloaded file. Then turn on Nino under Settings › Apps › Special app access › Display over other apps. An app installed this way does not update by itself.
 
 5. If none of this works, show the subtitles on your phone or on the computer screen.
 

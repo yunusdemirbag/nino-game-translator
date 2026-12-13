@@ -1292,9 +1292,9 @@
         {
           "id": "atv-elle",
           "text": {
-            "tr": "Hiçbiri olmadıysa son çare elle kurmak. TV'nin tarayıcısını aç ve en üstteki adres çubuğuna is.gd/ninotvapk yaz. İnen dosyayı açıp kur. Sonra TV'de Ayarlar › Uygulamalar › Özel uygulama erişimi › Diğer uygulamaların üzerinde göster › Nino'yu aç; bu, altyazıyı oyunun üstüne çizme iznidir. Bu yolla kurulan uygulama kendiliğinden güncellenmez. Kuruldu mu?",
-            "ar": "إذا ما زبط ولا شي، آخر حل إنك تركّبه بيدك. افتح متصفح التلفزيون واكتب is.gd/ninotvapk في شريط العنوان فوق. افتح الملف اللي نزل وركّبه. بعدين في التلفزيون روح الإعدادات › التطبيقات › الوصول الخاص للتطبيقات › الظهور فوق التطبيقات الأخرى (Display over other apps) › وشغّل Nino، وهذا إذن رسم الترجمة فوق اللعبة. التطبيق اللي يتركّب بهالطريقة ما يتحدّث لحاله. تركّب؟",
-            "en": "If nothing worked, the last resort is installing it by hand. Open the TV's browser and type is.gd/ninotvapk in the address bar at the top. Open the downloaded file and install it. Then on the TV turn on Settings › Apps › Special app access › Display over other apps › Nino; this lets Nino draw subtitles over the game. An app installed this way doesn't update by itself. Did it install?"
+            "tr": "Hiçbiri olmadıysa son çare elle kurmak. TV'nin tarayıcısını aç ve en üstteki adres çubuğuna ninogametranslator.com/tv.apk yaz. İnen dosyayı açıp kur. Sonra TV'de Ayarlar › Uygulamalar › Özel uygulama erişimi › Diğer uygulamaların üzerinde göster › Nino'yu aç; bu, altyazıyı oyunun üstüne çizme iznidir. Bu yolla kurulan uygulama kendiliğinden güncellenmez. Kuruldu mu?",
+            "ar": "إذا ما زبط ولا شي، آخر حل إنك تركّبه بيدك. افتح متصفح التلفزيون واكتب ninogametranslator.com/tv.apk في شريط العنوان فوق. افتح الملف اللي نزل وركّبه. بعدين في التلفزيون روح الإعدادات › التطبيقات › الوصول الخاص للتطبيقات › الظهور فوق التطبيقات الأخرى (Display over other apps) › وشغّل Nino، وهذا إذن رسم الترجمة فوق اللعبة. التطبيق اللي يتركّب بهالطريقة ما يتحدّث لحاله. تركّب؟",
+            "en": "If nothing worked, the last resort is installing it by hand. Open the TV's browser and type ninogametranslator.com/tv.apk in the address bar at the top. Open the downloaded file and install it. Then on the TV turn on Settings › Apps › Special app access › Display over other apps › Nino; this lets Nino draw subtitles over the game. An app installed this way doesn't update by itself. Did it install?"
           }
         }
       ],

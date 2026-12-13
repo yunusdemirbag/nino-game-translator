@@ -35,7 +35,7 @@ Altyazının TV'de, oyunun üstünde çıkması için TV'ye bir kez **Nino TV** 
 **Katman izni ("Diğer uygulamaların üzerinde göster"):** Altyazıyı oyunun üstüne çizmek için gerekir. Nino kurarken bu izni kendisi verir. Elle kurduysanız TV'de **"Tek seferlik bir izin lazım"** ekranı çıkar. İki düğme var: **TV ayarlarından izin ver** ve **İzinsiz sürdür**. Elle açmak için: **Ayarlar › Uygulamalar › Özel uygulama erişimi › Diğer uygulamaların üzerinde göster › Nino**. İzinsiz sürdürürseniz oyun Nino'nun içinde açılır; bazı TV'lerde görüntü siyah kalabilir.
 
 **Geliştirici seçeneklerine ulaşamıyorsanız (son çare, elle kurma):**
-1. TV'nin tarayıcısında en üstteki adres çubuğuna `is.gd/ninotvapk` yazın.
+1. TV'nin tarayıcısında en üstteki adres çubuğuna `ninogametranslator.com/tv.apk` yazın.
 2. İnen dosyayı açıp kurun.
 3. TCL gibi TV'lerde yukarıdaki katman iznini de açın.
 Bu yolla kurulan uygulama **kendiliğinden güncellenmez**. Güncellemek için bu adımları tekrarlayın ya da hata ayıklamayı açıp Nino'dan yeniden kurun.

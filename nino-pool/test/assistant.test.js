@@ -29,7 +29,7 @@ test("soru modele bilgi tabanıyla gider, cevap döner", async () => {
   assert.equal(body.report, null);
   assert.match(calls[0].system, /App language: tr/);
   assert.match(KNOWLEDGE, /Samsung akıllı monitörler/);
-  assert.match(KNOWLEDGE, /is\.gd\/ninotvapk/);
+  assert.match(KNOWLEDGE, /ninogametranslator\.com\/tv\.apk/);
 });
 
 test("model anahtarı yoksa yardımcı kapalı", async () => {

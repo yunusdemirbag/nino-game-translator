@@ -172,7 +172,7 @@ Geliştirici modu açıksa Nino güncellemeyi kendisi yapar.
 ### 5.3 Son çare: TV'nin tarayıcısıyla elle kurulum (yalnız Android TV / Google TV)
 
 Yukarıdaki yollar olmazsa:
-1. TV'nin tarayıcısında en üstteki **adres (URL) çubuğuna** `https://is.gd/ninotvapk` yazın.
+1. TV'nin tarayıcısında en üstteki **adres (URL) çubuğuna** `https://ninogametranslator.com/tv.apk` yazın.
    (Tam adres: `https://yunusdemirbag.github.io/nino-game-translator/tv.apk`)
 2. İnen dosyayı açıp kurun.
 3. Bazı TV'lerde (ör. TCL) şu izni de açın: **Ayarlar › Uygulamalar › Özel uygulama erişimi › Diğer uygulamaların

@@ -76,7 +76,7 @@ bölümleriyle çelişirse o iki bölüm doğrudur (güncel uygulamaların gerç
   yeniden başlatılır. Mac'teki Nino (V3.4) hangi adımın eksik olduğunu kendisi gösterir.
 - Xbox'ta bağlantı sürekli kopuyorsa ("uzaktan yürütmeyi durdurdu"): Xbox'ta Ayarlar › Genel › TV ve ekran
   seçenekleri'nden çözünürlüğü 1080p yapmak bazı kullanıcılarda sorunu çözdü.
-- TV uygulamasını elle indirme adresi: is.gd/ninotvapk (eski is.gd/ninoapk bağlantısı çalışmaz).
+- TV uygulamasını elle indirme adresi: ninogametranslator.com/tv.apk (eski is.gd bağlantıları bazı internet hatlarında açılmaz).
 - Windows'ta Nino açılırken "beklenmeyen bir hata" penceresi çıkıyorsa kullanıcıdan
   %LOCALAPPDATA%\Nino\hata.log dosyasını (V3.5'ten önceki sürümlerde %LOCALAPPDATA%\Nino\hata.log) Sorun
   Bildir ile ya da GitHub'dan göndermesini iste. Pencerenin kendisi dosyanın tam yolunu yazar.

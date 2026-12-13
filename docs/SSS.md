@@ -126,7 +126,7 @@ Yapı satırı bulunamıyorsa ya da 7 kez basınca bir şey olmuyorsa:
 
 3. Bu satır hiç yoksa TV büyük ihtimalle Android TV değildir. Vidaa, TiVo OS, Titan OS ve Android olmayan Vestel'lere uygulama kurulamaz.
 
-4. Android TV olduğu hâlde geliştirici seçeneklerine ulaşamıyorsan son çare elle kurmaktır: TV'nin tarayıcısında adres çubuğuna is.gd/ninotvapk yaz, inen dosyayı açıp kur. Sonra Ayarlar › Uygulamalar › Özel uygulama erişimi › Diğer uygulamaların üzerinde göster › Nino iznini aç. Bu yolla kurulan uygulama kendiliğinden güncellenmez.
+4. Android TV olduğu hâlde geliştirici seçeneklerine ulaşamıyorsan son çare elle kurmaktır: TV'nin tarayıcısında adres çubuğuna ninogametranslator.com/tv.apk yaz, inen dosyayı açıp kur. Sonra Ayarlar › Uygulamalar › Özel uygulama erişimi › Diğer uygulamaların üzerinde göster › Nino iznini aç. Bu yolla kurulan uygulama kendiliğinden güncellenmez.
 
 5. Hiçbiri olmazsa altyazıyı telefonda ya da bilgisayar ekranında göster.
 
