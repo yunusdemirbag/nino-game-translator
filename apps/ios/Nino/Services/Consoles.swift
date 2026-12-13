@@ -26,7 +26,8 @@ enum Consoles {
         return first.isEmpty ? await discoverOnce(seconds: seconds) : first
     }
 
-    private static func discoverOnce(seconds: Double) async -> [Found] {
+    /// Tek arama turu.
+    static func discoverOnce(seconds: Double) async -> [Found] {
         let discovery = ConsoleDiscovery()
         defer { discovery.stop() }
         guard let stream = try? discovery.consoles() else { return [] }
@@ -140,4 +141,29 @@ final class LatestBox<T>: @unchecked Sendable {
     private var value: T?
     func set(_ v: T) { lock.withLock { value = v } }
     func get() -> T? { lock.withLock { value } }
+}
+
+/// PS5'in ağdaki adresi değişince yeni adresin bulunması (Android `HostRelocation`, Windows `MoveSearch` ile aynı kural).
+enum ConsoleMove {
+    /// Bütün ağda arama en çok bu aralıkla yapılır.
+    static let searchInterval: TimeInterval = 30
+
+    static func maySearch(last: Date?, now: Date) -> Bool {
+        last.map { now.timeIntervalSince($0) >= searchInterval } ?? true
+    }
+
+    /// Yalnız kayıtlı türden konsollar. Adı tutan tek konsol varsa o; adı tutan yoksa ağdaki tek konsol. Belirsizse nil.
+    static func pick(_ found: [ConsoleInfo], name: String, isPS5: Bool) -> ConsoleInfo? {
+        let sameType = found.filter { $0.isPS5 == isPS5 }
+        let same = name.isEmpty ? [] : sameType.filter { $0.name == name }
+        if same.count == 1 { return same[0] }
+        return same.isEmpty && sameType.count == 1 ? sameType[0] : nil
+    }
+
+    /// "Bu adreste PS5 yok" yalnız konsol gerçekten cevap vermediyse söylenir: dinlenmedeyse uyuyor, açıksa bağlantı
+    /// kurulamamıştır.
+    static func refine(_ reason: AppModel.Reason, answer: ConsoleInfo.State?) -> AppModel.Reason {
+        guard case .notFound = reason, let answer else { return reason }
+        return answer == .standby ? .asleep : .network
+    }
 }

@@ -214,5 +214,6 @@
   "upd_list_title": "Ano ang bago sa update na ito?",
   "upd_li1": "<b>Suporta sa PS4.</b> Hinahanap ng Nino ang PS4 mo sa network, ipinapares at kumokonekta.",
   "upd_li2": "<b>Paalala ng library.</b> Libreng isinasalin ang mga laro sa library ng Nino. Kapag nagbukas ka ng larong wala sa library, sasabihin ito ng Nino at maidaragdag mo ang API key mo sa isang tap. Sapat na ang libreng Gemini key.",
-  "upd_li3": "<b>Bumalik sa iPhone ang puwesto ng salin sa TV.</b> Ilagay ang salin sa ibabaw ng subtitle ng laro, sa itaas o ibaba nito, o sa isang nakapirming puwesto."
+  "upd_li3": "<b>Bumalik sa iPhone ang puwesto ng salin sa TV.</b> Ilagay ang salin sa ibabaw ng subtitle ng laro, sa itaas o ibaba nito, o sa isang nakapirming puwesto.",
+  "upd_li4": "<b>Mga ayos sa 4.7.2.</b> Kapag nagbago ang network address ng PS5, hahanapin itong muli ng Nino sa iPhone. Kusa nang nagsasara ang “handa na” na kahon sa TV."
 }

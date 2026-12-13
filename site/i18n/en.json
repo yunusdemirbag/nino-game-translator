@@ -214,5 +214,6 @@
   "upd_list_title": "What's in this update?",
   "upd_li1": "<b>PS4 support.</b> Nino finds your PS4 on the network, pairs and connects.",
   "upd_li2": "<b>Library notice.</b> Games in the Nino library are translated for free. When you open a game that isn't in the library, Nino tells you, and you can add your API key in one tap. A free Gemini key is enough.",
-  "upd_li3": "<b>Translation position on TV is back on iPhone.</b> Put the translation over, above or below the game's subtitle, or in a fixed spot."
+  "upd_li3": "<b>Translation position on TV is back on iPhone.</b> Put the translation over, above or below the game's subtitle, or in a fixed spot.",
+  "upd_li4": "<b>4.7.2 fixes.</b> If your PS5's network address changes, Nino on iPhone finds it again. The “ready” box on the TV now closes by itself."
 }

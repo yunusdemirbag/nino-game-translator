@@ -214,5 +214,6 @@
   "upd_list_title": "Bản cập nhật này có gì mới?",
   "upd_li1": "<b>Hỗ trợ PS4.</b> Nino tìm PS4 của bạn trong mạng, ghép đôi và kết nối.",
   "upd_li2": "<b>Thông báo thư viện.</b> Trò chơi trong thư viện Nino được dịch miễn phí. Khi bạn mở trò chơi không có trong thư viện, Nino sẽ báo và bạn có thể thêm khóa API chỉ với một chạm. Khóa Gemini miễn phí là đủ.",
-  "upd_li3": "<b>Vị trí bản dịch trên TV đã trở lại trên iPhone.</b> Đặt bản dịch đè lên, phía trên hoặc phía dưới phụ đề của trò chơi, hoặc ở một chỗ cố định."
+  "upd_li3": "<b>Vị trí bản dịch trên TV đã trở lại trên iPhone.</b> Đặt bản dịch đè lên, phía trên hoặc phía dưới phụ đề của trò chơi, hoặc ở một chỗ cố định.",
+  "upd_li4": "<b>Bản sửa 4.7.2.</b> Nếu địa chỉ mạng của PS5 thay đổi, Nino trên iPhone sẽ tự tìm lại. Hộp “sẵn sàng” trên TV nay tự đóng."
 }

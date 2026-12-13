@@ -115,11 +115,10 @@ bölümleriyle çelişirse o iki bölüm doğrudur (güncel uygulamaların gerç
 - Mac PS5'i bulamıyor: Sistem Ayarları › Gizlilik ve Güvenlik › Yerel Ağ'da Nino'ya izin verin.
 - Çeviri yanlış ya da kalitesiz: Ayarlar › Çeviri'den yapay zekâ çevirisini açın (iPhone: Ayarlar › Çeviri › "Kendi API anahtarın" kartına dokun › Gemini › anahtarı yapıştır › Kaydet). Gemini'nin ücretsiz anahtarı yeterlidir
   (Google AI Studio'dan alınır). DeepL, ChatGPT, Claude ve bilgisayardaki yerel model de seçilebilir.
-- TV'nin sol altındaki küçük Nino işareti (logo, filigran): Nino'nun "Altyazının görünüşü" ayarlarında kapatılır (Mac: "TV'de Nino işaretini göster", Windows: "TV'de küçük Nino işaretini göster", Android: "Nino işaretini TV
-  ekranında göster"); yalnız bu işaret gizlenir, altyazılar sürer. iPhone uygulamasında bu ayar YOK: iPhone'dan
-  bağlanınca işaret görünür; iPhone'da bu ayarı anlatma, yalnız "iPhone'da henüz yok, geliştiriciye iletildi" de.
-- Yazı çok küçük/büyük, siyah kutu istemiyorum, yazı tipi: Ayarlar › Altyazının görünüşü (boyut, renk, arka plan %0 ile kutu
-  kalkar, yazı tipi: Aksiyon/GTA tarzı varsayılan, Modern, Yuvarlak, Sade; iPhone'da yazı tipi seçimi yok, "Otomatik yazı boyu" var).
+- TV'nin sol altındaki küçük Nino işareti (logo, filigran): güncel uygulamaların hiçbirinde kapatma ayarı YOK (Mac, Windows,
+  Android, iPhone). Olmayan bir ayarı anlatma; "şu an kapatılamıyor, altyazıları etkilemez" de.
+- Yazı çok küçük/büyük, siyah kutu istemiyorum, yazı tipi: Ayarlar › Altyazının görünüşü (boyut, arka plan "Yok" ile kutu
+  kalkar; metin rengi yalnız Android ve iPhone'da). Yazı tipi seçimi güncel uygulamalarda YOK.
 
 ## Bilinen sorunlar ve kısa cevaplar (23 Kasım 2026, 4.5 / 4.5.1 sonrası)
 - Düzeltmesi henüz olmayan hatalarda şunu söyle: "Bu sorun geliştiriciye iletildi, düzeltme üzerinde çalışılıyor." ve

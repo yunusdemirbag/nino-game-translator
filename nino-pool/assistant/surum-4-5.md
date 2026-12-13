@@ -1,5 +1,18 @@
 <!-- SPDX-License-Identifier: AGPL-3.0-only -->
-## Nino V4.6 (güncel sürüm, 29 Kasım 2026)
+## Nino V4.7 (güncel sürüm, Aralık 2026)
+
+- Güncel sürüm 4.7'dir: Windows, Mac, Android, iPhone/iPad ve TV uygulamaları 4.7.2. TV'de 4.6.0 görünüyorsa
+  da çalışır; Nino'dan TV'ye yeniden kurunca 4.7.2 olur. "V4.7 çıkmadı" deme.
+- Yeni: PS4 desteği (PS4 sistem yazılımı 8.0 ve üstü); kütüphanede olmayan oyunda "Bu oyun kütüphanede yok" uyarısı;
+  oyun sırasında PS5 dinlenmeye alınınca Nino onu yeniden uyandırmaz.
+- 4.7.2: iPhone, PS5'in ağ adresi değişince onu yeniden bulur; TV'deki "Çeviriye hazır" kutusu ekranda kalmaz, kendiliğinden kapanır.
+- Android 4.7.0 açılışta ya da altyazı gelince kapanıyordu; 4.7.1'de düzeldi. Android'de "uygulama kapanıyor" diyene önce
+  4.7.1'e güncellemesini söyle.
+- "… adresinde PS5 yok" ve PS5'in adresi değişmişse: Android, Windows ve Mac yeni adresi kendisi bulur. iPhone'da
+  4.7.0 ve öncesi eski adreste kalır; çözüm yeniden eşlemek ya da modemde PS5'e sabit adres vermektir. iPhone'da 4.7.2 ve
+  sonrası yeni adresi kendisi bulur.
+
+## Nino V4.6 (29 Kasım 2026)
 
 - Mac, Windows, iPhone/iPad, Android telefon ve TV uygulamaları (Android TV, Samsung, LG) 4.6.0'dır. Aşağıdaki V4.5
   bilgileri 4.6'da da geçerlidir; ana ekrandaki sürüm "V4.6.0" görünür.
@@ -109,7 +122,7 @@ kullanıcının cihazını sorup o cihazın adını söyle.
     ver", "Televizyon" kutusu, "Görüntü gelmiyorsa: Katman kipi", "TV uygulamasını bu telefonla yükle".
   - "Altyazının görünüşü": "Otomatik yazı boyu", "Yazı boyu" (Küçük–Büyük), "Arka plan" (… "Tam koyu"), "Metin rengi"
     (Beyaz / Sarı), "Konuşanın adı", "Altyazı bölgesi" (Alt kısım / Üst kısım / Tüm ekran / Özel; "Dikey yer", "Boyut"),
-    "Deneme Altyazısı Yolla". iPhone'da yazı tipi seçimi ve TV'deki Nino işaretini kapatma ayarı YOKTUR.
+    "Deneme Altyazısı Yolla". Yazı tipi seçimi ve TV'deki Nino işaretini kapatma ayarı YOKTUR.
   - "Çeviri": "Nino Game Translator Kütüphanesi Aktif" kartı (kütüphanedeki oyunlar), "Çeviri dili", "Kendi API anahtarın"
     kartı (kapalı gelir; dokununca açılır: Ücretsiz / DeepL / Gemini / Başka (OpenAI, Claude); seçince "Gemini API anahtarı"
     alanı çıkar, yapıştırıp "Kaydet"), "Oyun Paketleri", "Ortak havuza destek ol", "Bildirimler", "Değişmeyen altyazı alanını
@@ -121,10 +134,8 @@ kullanıcının cihazını sorup o cihazın adını söyle.
   - Yazı boyutu ve renk (beyaz / sarı).
   - Arka plan "Yok"tan "Opak"a; "Yok" seçilince siyah kutu kalkar.
   - Yerleşim (İngilizce yazının üstü / yukarısı / aşağısı / sabit yer) ve Android TV için gösterim modu (içinde / katman).
-  - Yazı tipi: "Aksiyon (GTA gibi)", "Modern", "Yuvarlak", "Sade" (iPhone'da yazı tipi seçimi yok). Android'de
-    "Yuvarlak" yerine "Yumuşak köşeli" yazar.
-- TV'deki küçük Nino işaretinin ayarı (iPhone'da YOK; iPhone'dan bağlanınca işaret görünür): Mac'te "TV'de Nino işaretini göster", Windows'ta "TV'de küçük Nino
-  işaretini göster", Android'de "Nino işaretini TV ekranında göster".
+  - Yazı tipi seçimi güncel uygulamalarda YOK; metin rengi yalnız Android ve iPhone'da seçilir.
+- TV'deki küçük Nino işaretini kapatma ayarı hiçbir uygulamada YOK; işaret altyazıları etkilemez.
 - Çeviri motoru:
   - Mac: ücretsiz Nino havuzu ya da Gemini; "Başka çeviri motorları" altında DeepL, OpenAI, Claude ve yerel model.
   - Windows ("Çeviriyi yapan"): "Ücretsiz (bilgisayarınızda)", DeepL, Gemini, OpenAI, Claude ya da "Kendi modeliniz

@@ -6,7 +6,7 @@
 (function (root) {
   'use strict';
 
-  var VERSION = '4.6.0';
+  var VERSION = '4.7.2';
   var LABEL = 'V4.5';
 
   var doc = root.document;
@@ -121,7 +121,8 @@
   function showStatus(autoClose) {
     on(statusBox, true);
     clearTimeout(statusTimer);
-    if (autoClose) statusTimer = setTimeout(hideStatus, 8000);
+    // Kumandayla açılan da kapanır: kapatma tuşunu bilmeyen oyuncuda kutu oyunun üstünde kalıyordu.
+    statusTimer = setTimeout(hideStatus, autoClose ? 8000 : 20000);
     refreshLobby();
   }
   function hideStatus() { on(statusBox, false); refreshLobby(); }
@@ -457,7 +458,7 @@
       case 'screen-clear': board.hide(); break;
       case 'region': board.showArea(cmd.region); break;
       case 'region-clear': board.hideAreas(); break;
-      case 'started': sayStarted(); badge(true); break;
+      case 'started': hideStatus(); sayStarted(); badge(true); break;
       case 'stopped': badge(false); clearAll(); if (dog.userStop) dog.userStop(); break;
     }
   }

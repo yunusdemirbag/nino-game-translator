@@ -40,6 +40,7 @@ Bu güncellemede:
 - **PS4 desteği.** Nino PS4'ü ağda bulur, eşleşir ve bağlanır.
 - **Kütüphane uyarısı.** Nino kütüphanesindeki oyunlar ücretsiz çevrilir. Kütüphanede olmayan bir oyun açınca Nino bunu söyler, tek dokunuşla API anahtarını ekleyebilirsin. Ücretsiz Gemini anahtarı yeterli.
 - **Çevirinin TV'deki yeri iPhone'a geri geldi.** Çeviriyi altyazının üstüne, altına ya da sabit bir yere koyabilirsin.
+- **4.7.2 düzeltmeleri.** PS5'in ağ adresi değişirse iPhone'daki Nino onu yeniden bulur. TV'deki "Çeviriye hazır" kutusu kendiliğinden kapanır.
 
 ## Nasıl görünüyor?
 

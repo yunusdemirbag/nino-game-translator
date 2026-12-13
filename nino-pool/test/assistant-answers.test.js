@@ -400,9 +400,10 @@ test("iPhone: olmayan ayar anlatılmaz; menü adları iPhone'unki (bildirim 9be9
   const ios = (text, lang = "tr") => match([user(text)], lang, "ios");
   const fil = ios("filigranı kaldır");
   assert.equal(fil.id, "filigran");
-  assert.match(fil.reply, /henüz yok/);
+  assert.match(fil.reply, /kapatma ayarı yok/);
   assert.doesNotMatch(fil.reply, /seçeneğini kapat/);
-  assert.match(match([user("filigranı kaldır")], "tr", "mac").reply, /seçeneğini kapat/);
+  // 4.5'ten beri hiçbir uygulamada bu ayar yok; bilgisayardakine de olmayan düğme anlatılmaz.
+  assert.doesNotMatch(match([user("filigranı kaldır")], "tr", "mac").reply, /seçeneğini kapat/);
   const ar = ios("اخفاء العلامة المائية", "ar");
   assert.equal(ar.id, "filigran");
   assert.match(ar.reply, /لا يحتوي/);

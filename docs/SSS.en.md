@@ -408,17 +408,15 @@ Does the game picture show inside Nino?
 
 You change how subtitles look in Nino's settings: on Mac, Windows and Android, Settings › Subtitle appearance; on iPhone too, Settings › Subtitle look.
 
-1. Text size and color (white or yellow) are here.
+1. Text size is here; with automatic text size on, it follows the game's text. Text color (white or yellow) can be chosen only on Android and iPhone.
 
 2. The background goes from None to Opaque. Choosing None removes the black box.
 
-3. Fonts: Action (GTA style), Modern, Rounded or Simple. iPhone has no font choice (it has Automatic text size), and Android calls Rounded Soft-cornered.
+3. The current version has no font choice.
 
-4. To turn off the small Nino mark on the TV, switch off the option to show the Nino mark on the TV (its name differs slightly per app). Subtitles keep working. The iPhone app does not have this option yet.
+4. The current version has no option to hide the small Nino mark on the TV; it does not affect the subtitles.
 
-5. On Android, if the option to match the game's subtitle size on the TV is on, the TV text follows the size of the game's text.
-
-6. If the text on the TV never changes, the TV app is old; reinstall it from Nino on your phone or computer.
+5. If the text on the TV never changes, the TV app is old; reinstall it from Nino on your phone or computer.
 
 Did you find the setting you wanted?
 

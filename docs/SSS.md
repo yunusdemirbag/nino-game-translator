@@ -408,17 +408,15 @@ Nino'nun ekranında oyun görüntüsü geliyor mu?
 
 Altyazının görünüşünü Nino'nun ayarlarından değiştirirsin: Mac, Windows ve Android'de Ayarlar › Altyazının görünüşü, iPhone'da da Ayarlar › Altyazının görünüşü.
 
-1. Yazı boyutu ve renk (beyaz ya da sarı) buradadır.
+1. Yazı boyutu buradadır; "Otomatik yazı boyu" açıkken oyunun yazısına uyar. Metin rengi (beyaz ya da sarı) yalnız Android ve iPhone'da seçilir.
 
 2. Arka plan Yok'tan Opak'a ayarlanır. Yok seçilince siyah kutu kalkar.
 
-3. Yazı tipi: Aksiyon (GTA gibi), Modern, Yuvarlak ya da Sade. iPhone'da yazı tipi seçimi yok ("Otomatik yazı boyu" var). Android'de Yuvarlak yerine Yumuşak köşeli yazar.
+3. Yazı tipi seçimi güncel sürümde yok.
 
-4. TV'deki küçük Nino işaretini kapatmak için Mac'te TV'de Nino işaretini göster, Windows'ta TV'de küçük Nino işaretini göster, Android'de Nino işaretini TV ekranında göster seçeneğini kapat. Altyazılar sürer. iPhone'da bu ayar henüz yok.
+4. TV'deki küçük Nino işaretini kapatma ayarı güncel sürümde yok; işaret altyazıları etkilemez.
 
-5. Android'de TV'de oyunun altyazı boyuna uydur açıksa TV'deki boy oyunun yazısına uyar.
-
-6. TV'deki yazı hiç değişmiyorsa TV uygulaması eskidir; telefondaki ya da bilgisayardaki Nino'dan TV'ye yeniden kur.
+5. TV'deki yazı hiç değişmiyorsa TV uygulaması eskidir; telefondaki ya da bilgisayardaki Nino'dan TV'ye yeniden kur.
 
 İstediğin ayarı bulabildin mi?
 

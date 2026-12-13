@@ -1047,9 +1047,10 @@ final class AppModel: ObservableObject {
         }
         runTask?.cancel()
         eventsTask?.cancel()
-        let host = console.host
-        watchConsoleGame(host: host)
+        watchConsoleGame(host: console.host)
         runTask = Task { [weak self] in
+            var host = console.host
+            var lastMoveSearch: Date?
             var delay: TimeInterval = 2
             var silentSessions = 0
             var retry = 0
@@ -1058,10 +1059,30 @@ final class AppModel: ObservableObject {
             var everStreamed = false
             while !Task.isCancelled {
                 guard let self else { return }
+                self.link = .connecting
+                // Kayıtlı adres önce sorulur. Cevap yoksa (modem PS5'e yeni adres verdiyse) bütün ağda aranır, bulunan
+                // adres kaydedilir; kullanıcının yeniden eşlemesi gerekmez. Öbür uygulamalardaki kuralla aynıdır.
+                var answer = await self.askConsole(host: host, isPS5: console.isPS5)
+                if Task.isCancelled || self.userStopped { return }
+                if answer == nil, ConsoleMove.maySearch(last: lastMoveSearch, now: Date()) {
+                    lastMoveSearch = Date()
+                    let moved = await self.findMovedConsole(console)
+                    if Task.isCancelled || self.userStopped { return }
+                    if let moved {
+                        answer = moved
+                        if moved.address != host {
+                            SessionLog.shared.add("ps5.moved")
+                            host = moved.address
+                            // Adı tutmayan konsol yalnız bu oturumda denenir; kaydedilirse başkasının PS5'i kalıcı olurdu.
+                            if console.name.isEmpty || moved.name == console.name { self.saveConsoleHost(host, for: console) }
+                            self.watchConsoleGame(host: host)
+                        }
+                    }
+                }
+                SessionLog.shared.add("ps5.probe \(answer?.state.rawValue ?? "none")")
                 let session = RemotePlaySession(address: host, console: registered)
                 self.session = session
                 self.sessionAttempts += 1
-                self.link = .connecting
                 let source = FrameTap(session) { [weak self] frame in
                     AppDiagnosis.shared.frame(frame.image)
                     Task { @MainActor in self?.lastFrame = frame.image; self?.lastFrameAt = Date() }
@@ -1132,6 +1153,7 @@ final class AppModel: ObservableObject {
                 if gotFrames { everStreamed = true }
                 silentSessions = gotFrames ? 0 : silentSessions + 1
                 var reason = quit.get().map { Self.reason(fromQuit: $0, host: host) } ?? .network
+                reason = ConsoleMove.refine(reason, answer: answer?.state)
                 if let pin = self.pinFailure { reason = pin; self.pinFailure = nil }
                 if silentSessions >= 3, self.link == .streaming { reason = .noPicture }
                 let wasStreaming = self.link == .streaming
@@ -1158,6 +1180,25 @@ final class AppModel: ObservableObject {
                 delay = min(30, delay * 2)
             }
         }
+    }
+
+    /// Kayıtlı adresteki konsol; cevap yoksa ya da cevap veren başka türden bir konsolsa nil.
+    private func askConsole(host: String, isPS5: Bool) async -> ConsoleInfo? {
+        guard !ephemeral, let info = try? await ConsoleDiscovery().probe(host: host, timeout: 2) else { return nil }
+        return info.isPS5 == isPS5 ? info : nil
+    }
+
+    private func findMovedConsole(_ saved: PairedConsole) async -> ConsoleInfo? {
+        guard !ephemeral else { return nil }
+        return ConsoleMove.pick(await Consoles.discoverOnce(seconds: 3).compactMap(\.info), name: saved.name, isPS5: saved.isPS5)
+    }
+
+    /// Konsolun yeni adresini kaydeder (bu arada başka bir konsol eşlendiyse dokunmaz).
+    func saveConsoleHost(_ host: String, for paired: PairedConsole) {
+        guard var current = console, current.registKey == paired.registKey, current.host != host else { return }
+        current.host = host
+        console = current
+        store.save(current, for: Keys.console)
     }
 
     /// Xbox ev yayını: oturum kendi yeniden denemesini yapar (5/15/45 sn, sonra durur); model yalnız durumu yazar.
